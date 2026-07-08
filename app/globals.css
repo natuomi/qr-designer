@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #5BB8A3;
+  --text-dark: #1a3028;
+  --text-mid: #2d5045;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: linear-gradient(160deg, #5BB8A3 0%, #b8e0d0 40%, #E8F5D8 100%);
+  min-height: 100vh;
+  font-family: var(--font-noto-sans-jp), sans-serif;
+  color: var(--text-dark);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-space-grotesk), var(--font-noto-sans-jp), sans-serif;
+}
+
+input, select, textarea, button { font-family: inherit; }
+
+::-webkit-scrollbar { height: 4px; width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(91,184,163,0.4); border-radius: 99px; }
+
+input[type="color"] {
+  -webkit-appearance: none;
+  width: 32px; height: 32px;
+  border: none; border-radius: 8px;
+  padding: 0; cursor: pointer;
+  background: none;
+}
+input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+input[type="color"]::-webkit-color-swatch { border: none; border-radius: 8px; }
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 24px rgba(91, 184, 163, 0.1);
+}
